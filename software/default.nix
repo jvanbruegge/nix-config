@@ -49,7 +49,7 @@
         inkscapeExtensions = with inkscape-extensions; [ inkstitch ];
       })
       inotify-tools
-      (isabelle.withComponents (p: [p.isabelle-linter]))
+      #(isabelle.withComponents (p: [p.isabelle-linter]))
       jq
       jellyflix
       kubectl

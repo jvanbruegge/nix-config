@@ -5,10 +5,8 @@
 
   services.netbird.enable = true;
 
-  virtualisation = {
-    docker.enable = true;
-    virtualbox.host.enable = true;
-  };
+  virtualisation.docker.enable = true;
+
   users.users.jan.extraGroups = [ "docker" "vboxusers" ];
   users.extraGroups.vboxusers.members = [ "jan" ];
 
